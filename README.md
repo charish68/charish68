@@ -9,7 +9,7 @@ I build AI systems, Python backends and browser automation. I finished a B.Tech 
 ## Start here
 
 ### [PhoenixRPA](https://github.com/charish68/PhoenixRPA)
-Browser automation that repairs itself when a website changes. On 20 holdout test pages, wrong-element repairs fell from 6 to 1 after I reworked the matcher.
+Browser automation that repairs itself when a website changes. On 20 holdout test pages, wrong-element repairs fell from 6 to 1 after a matcher rewrite.
 
 <a href="https://github.com/charish68/PhoenixRPA"><img src="https://raw.githubusercontent.com/charish68/PhoenixRPA/main/docs/demo.gif" width="560" alt="PhoenixRPA keeps working after a form is redesigned"></a>
 
@@ -22,7 +22,7 @@ Browser automation that repairs itself when a website changes. On 20 holdout tes
 | [ClaimCheck](https://github.com/charish68/claimcheck) | Checks resume claims against the code on GitHub and shows the exact line that proves each one | LangGraph, FastAPI |
 | [AdaptiveRAG](https://github.com/charish68/AdaptiveRAG) | Declines to answer when its sources are too weak. Unsupported answers fell from 83% to 32% of questions, at the cost of answering fewer | FAISS, Qwen, PyTorch |
 | [PrajaAI](https://github.com/charish68/PrajaAI) | Helps people prepare Andhra Pradesh service applications in English, Telugu and Hindi | Gemini, OCR, React |
-| [UdhaarBook](https://github.com/charish68/udhaarbook) | Credit ledger for small shops. | React, FastAPI, PostgreSQL |
+| [UdhaarBook](https://github.com/charish68/udhaarbook) | Credit ledger for small shops | React, FastAPI, PostgreSQL |
 | [Cloud AI Data Platform](https://github.com/charish68/cloud-ai-data-platform) | Upload a CSV, train a model and predict through an API | scikit-learn, Docker |
 
 Each of these runs its tests on GitHub at every push.
